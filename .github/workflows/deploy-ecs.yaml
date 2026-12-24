@@ -6,7 +6,7 @@ on:
 
 env:
   AWS_REGION: eu-central-1                # Update to your AWS region
-  ECR_REPOSITORY: angular-app             # Your ECR repo name
+  ECR_REPOSITORY: abhi_tripathi/angualr-app             # Your ECR repo name
   ECS_CLUSTER: angular-cluster            # Your ECS cluster name
   ECS_SERVICE: angular-service            # Your ECS service name
   TASK_DEFINITION: angular-task           # Your ECS task definition family
