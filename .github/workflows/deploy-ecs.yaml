@@ -10,7 +10,7 @@ env:
   ECS_CLUSTER: angular-app           # Your ECS cluster name
   ECS_SERVICE: angular-service            # Your ECS service name
   TASK_DEFINITION: angualr-task           # Your ECS task definition family
-  CONTAINER_NAME: angular-container       # Container name inside task definition
+  CONTAINER_NAME: angualr-container     # Container name inside task definition
 
 jobs:
   deploy:
